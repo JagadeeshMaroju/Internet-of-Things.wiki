@@ -2,13 +2,13 @@ In our first ICP, we have developed a traffic signaling system with predefined t
 
 Components/ Hardware Required:
 
-3 different LED’s (Red, Yellow, Green)
-3 Resistors of same value (680 ohms)
-Connecting wires
-Breadboard (for circuit connection)
-Arduino UNO Board
-Connector (to connect from Arduino board to PC)
-PC installed with Arduino Software
+1. 3 different LED’s (Red, Yellow, Green)
+1. 3 Resistors of same value (680 ohms)
+1. Connecting wires
+1. Breadboard (for circuit connection)
+1. Arduino UNO Board
+1. Connector (to connect from Arduino board to PC)
+1. PC installed with Arduino Software
 Circuit Diagram:
 
 
