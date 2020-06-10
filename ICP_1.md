@@ -36,6 +36,6 @@ Output:
 
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Output%201.jpeg)
 
-![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Output%202.jpeg)
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Output.jpeg)
 
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Output%203.jpeg)
