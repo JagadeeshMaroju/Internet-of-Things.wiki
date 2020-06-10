@@ -9,6 +9,7 @@ Components/ Hardware Required:
 1. Arduino UNO Board
 1. Connector (to connect from Arduino board to PC)
 1. PC installed with Arduino Software
+
 Circuit Diagram:
 
 
