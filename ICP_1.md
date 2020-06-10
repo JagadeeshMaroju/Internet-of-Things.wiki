@@ -12,7 +12,7 @@ Components/ Hardware Required:
 
 Circuit Diagram:
 
-
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Circuit%20Diagram.PNG)
 
 Below are the steps involved for circuit connection
 
