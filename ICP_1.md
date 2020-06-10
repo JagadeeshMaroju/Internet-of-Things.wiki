@@ -14,6 +14,8 @@ Circuit Diagram:
 
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Circuit%20Diagram.PNG)
 
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Circuit%20Connection.jpeg)
+
 Below are the steps involved for circuit connection
 
 1. Connect the positive end of Green LED to one end of resistor; the other end of resistor is connected to the 3rd pin of Arduino Board. The negative end of the LED is grounded to -ve end of breadboard with the help of connecting wire.
@@ -28,4 +30,12 @@ Below are the steps involved for circuit connection
 
 1. Program code is written defining the required inputs and outputs in the Arduino software. Run the code to check for the errors. Once compilation is completed, dump the code into Arduino board to check for output.
 
-Working: If we have connected Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after yellow LED turns off and green LED will start blinking. This process continues.
+If we have connected Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after yellow LED turns off and green LED will start blinking. This process continues.
+
+Output:
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Output%201.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Output%202.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_1/Documentation/Output%203.jpeg)
