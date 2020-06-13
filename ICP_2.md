@@ -23,3 +23,7 @@ For this entire system, we should connect buzzer and the buzzer should have diff
 ### Outputs:
 
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_2/Documentation/Image%201.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_2/Documentation/Image%202.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_2/Documentation/thinkspeak%20data.PNG)
