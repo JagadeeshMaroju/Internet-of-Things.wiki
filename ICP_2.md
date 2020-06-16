@@ -12,7 +12,7 @@ Components:
 * Connecting wires
 
 ### Video Link:
-[https://drive.google.com/file/d/1UbT56Hyx_PniN2_gHt2sPi3KR0-YIkEM/view?usp=sharing](https://drive.google.com/file/d/1UbT56Hyx_PniN2_gHt2sPi3KR0-YIkEM/view?usp=sharing)
+[https://youtu.be/YOQ663zfgUk](https://youtu.be/YOQ663zfgUk)
 
 ### Procedure:
 First we should code the display of LCD and later on connect each sensor separately and check their results. Connect buzzer which will produce noice when  humidity more than 50%. Also green led light will be lighten up when the temperature
