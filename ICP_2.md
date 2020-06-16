@@ -11,6 +11,9 @@ Components:
 * Bread board
 * Connecting wires
 
+### Video Link:
+
+
 ### Procedure:
 First we should code the display of LCD and later on connect each sensor separately and check their results. Connect buzzer which will produce noice when  humidity more than 50%. Also green led light will be lighten up when the temperature
 is less than 25C and red led light will be lighten up when temperature is greater than or equal to 25C.  After checking the response from sensor,the next part is to connect wifi module to sensor and check the collective response in thingspeak.
