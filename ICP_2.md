@@ -1,4 +1,5 @@
-### Title : Weather Station
+### Introduction :
+This ICP is about whether station monitoring and integrating with thingspeak.
 
 Components:
 
