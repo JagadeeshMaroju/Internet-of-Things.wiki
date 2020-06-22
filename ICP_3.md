@@ -1,6 +1,7 @@
-*Title : Affects of temperature on gas concentration in air using Arduino and ThingSpeak*
+### Title: 
+Affects of temperature on gas concentration in air using Arduino and ThingSpeak
 
-*Components:*
+### ### Components:
 
 * Arduino
 * Temperature and humidity sensor
@@ -9,7 +10,7 @@
 * Bread board
 * Connecting wires
 
-*Procedure:*
+### Procedure:
 
 First we should code the display of LCD and later on connect Temperature & Humidity and MQ135 Gas sensor separately and check their results. After checking the response from sensor,the next part is to connect wifi module to sensor and check the collective response in thingspeak.
 
