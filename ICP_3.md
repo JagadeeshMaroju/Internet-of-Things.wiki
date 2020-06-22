@@ -29,3 +29,7 @@ By this we observed relation between Temperature and Air Quality is that the air
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_3/Documentation/Connection%20Output.jpeg)
 
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_3/Documentation/Thingspeak%20output.PNG)
+
+
+### Video link:
+[https://youtu.be/U6CZ-dGo9-E](https://youtu.be/U6CZ-dGo9-E)
