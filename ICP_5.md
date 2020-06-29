@@ -27,3 +27,9 @@ This ICP is about calculating distance between the object and Ultrasonic sensor 
 1. When the distance is less than 20, blue light will be stopped.
 
 ### Outputs:
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_5/Documentation/Output%201.png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_5/Documentation/Output%202.png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_5/Documentation/Distance%20In%20Text%20File.PNG)
