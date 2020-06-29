@@ -42,6 +42,8 @@ Sending the sensor data to raspberry pi and also tweeting the same data into twi
 
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_6/Documentation/Twitter.PNG)
 
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_6/Documentation/44ACF327-874D-4270-9126-1E3C254B2C9F.jpeg)
+
 
 ### Video Link:
 [https://www.youtube.com/watch?v=Yy97UeHVZy0](https://www.youtube.com/watch?v=Yy97UeHVZy0)
