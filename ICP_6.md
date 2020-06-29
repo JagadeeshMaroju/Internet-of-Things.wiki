@@ -35,3 +35,13 @@ Sending the sensor data to raspberry pi and also tweeting the same data into twi
 1. Gave connections to the WiFi module from bread board and arduino.
 1. Connected raspberry pi with the arduino and sending the temperature data to raspberry pi.
 1. After receiving data to raspberry pi, used python script to capture the data from it and posting a tweet using twitter tweepy library.
+
+
+### Outputs:
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_6/Documentation/Part%201%20Output.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_6/Documentation/Twitter.PNG)
+
+
+### Video Link:
+[https://www.youtube.com/watch?v=Yy97UeHVZy0](https://www.youtube.com/watch?v=Yy97UeHVZy0)
