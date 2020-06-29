@@ -17,6 +17,7 @@ This ICP is about calculating distance between the object and Ultrasonic sensor 
 1. Connected LCD which captures distance from the object to ultrasonic sensor and provides a message when the distance is less.
 1. Connected buzzer and LED lights to the voltage and ground.
 1. Uploaded the code to arduino.
+1. Also created a python script to save the distance data into LCD.
 
 
 ### Functionality:
@@ -25,4 +26,4 @@ This ICP is about calculating distance between the object and Ultrasonic sensor 
 1. As the object comes closer to the sensor and when it reaches less than 20 buzzer starts producing sound as an indication along with the red light being lighten.
 1. When the distance is less than 20, blue light will be stopped.
 
-### ###Outputs:
+### Outputs:
