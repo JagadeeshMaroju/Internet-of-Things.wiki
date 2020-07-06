@@ -19,6 +19,8 @@ This ICP is about interfacing aruduino with node-RED. Installing arduino nodes i
 1. now, for installing arduino nodes into the node red,go to manage palettes and search for arduino nodes and then install them, now you can use the aduino nodes for different packages.
 1. To run a arduino project or to interface arduino with node red,we should deploy the standard firmata code in arduino ide. it is available in examples and then go to firmata and find standard firmata.open this file in arduino ide and deploy this code into arduino board.
 1. now setup the formation for traffic light system as shown in the following images and deploy it and run then you can see the leds blinking on the bread board system.
+[https://www.youtube.com/watch?v=n3FP9PUV3DQ&feature=youtu.be](https://www.youtube.com/watch?v=n3FP9PUV3DQ&feature=youtu.be)## Video link:
+
 
 ### Outputs:
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/ICP_7/Documentation/O1.jpeg)
