@@ -39,3 +39,50 @@ The Lab assignment is based on Smart IOT system that will have the capability of
 1. We have also used MIT to develop an android application which controls all the sensors and notify the sensor data to the user in the application.
 
 
+### Outputs:
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.14%20PM%20(1).jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.14%20PM.jpeg)
+
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.15%20PM.jpeg)
+
+
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.16%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.17%20PM%20(1).jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.18%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.25.18%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.26.36%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.28.05%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.29.41%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.31.56%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.32.13%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.32.37%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.33.06%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.33.21%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.36.08%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.36.32%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.38.20%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.38.43%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.39.03%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.53.16%20PM.jpeg)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_1/Documentation/WhatsApp%20Image%202020-07-05%20at%209.54.04%20PM.jpeg)
