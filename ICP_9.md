@@ -30,3 +30,6 @@ Same as connect the temperature sensor and humidity sensor to the raspberry pi a
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP%209/Documentation/2.PNG)
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP%209/Documentation/3.PNG)
 ![](https://github.com/vattemsaipavan/IOT/blob/master/ICP%209/Documentation/4.PNG)
+
+**Video link:
+[https://youtu.be/q1eTY1McPig](https://youtu.be/q1eTY1McPig)
