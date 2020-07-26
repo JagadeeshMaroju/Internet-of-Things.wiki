@@ -27,6 +27,8 @@ Connect all the possible sensors discussed in previous lectures with node red  a
 1. Integrated twitter using its API keys, and posting the sensor data to twitter for every 30 seconds.
 1. Integrated Gmail account to Arduino, which will send email updates to the gmail with sensors data for every 30 seconds.
 
+### Video link:
+[https://youtu.be/5bSAbwt9xsc](https://youtu.be/5bSAbwt9xsc)
 
 ### Outputs:
 ![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(85).png)
