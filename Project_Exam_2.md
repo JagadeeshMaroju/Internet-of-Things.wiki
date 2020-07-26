@@ -27,3 +27,35 @@ Connect all the possible sensors discussed in previous lectures with node red  a
 1. Integrated twitter using its API keys, and posting the sensor data to twitter for every 30 seconds.
 1. Integrated Gmail account to Arduino, which will send email updates to the gmail with sensors data for every 30 seconds.
 
+
+### Outputs:
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(85).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(84).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(83).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(82).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(81).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(80).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(79).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(78).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(77).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(76).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(75).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(74).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(71).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(70).png)
+
+![](https://github.com/JagadeeshMaroju/Internet-of-Things/blob/master/Project_Exam_2/Documentation/Screenshot%20(69).png)
+
