@@ -1,5 +1,29 @@
+### Team Memebers:
+
+* Akhil Kanugolu - 16297766
+* Vattem Sai Pavan - 16296461
+* Jagadeesh Maroju - 16297112
+* Pavan Yannamaneni - 16301933
+
+
 ### Title:
 Connect all the possible sensors discussed in previous lectures with node red  and visualize the data on the dashboard also posting to social net apps.
+
+### Work distribution:
+
+### Akhil Kanugolu & Vattem Sai Pavan:
+1. Worked on the Raspberry integration of the Temperature and humidity sensor (DHT), barometer meter(BMP280)
+1. Worked on the displaying the outputs using node-red dashboard
+1. Triggered the data on the social platforms like Twitter
+1. Sending an email notification when the sensors are triggered
+1. Implemented the node-red visualization
+
+### Jagadeesh Maroju & Pavan Yannamaneni:
+1. Worked on the Aurdino integration of the light,Dust and Gas
+1. Worked on the displaying the outputs using node-red dashboard
+1. Triggered the data on the social platforms like Twitter
+1. Sending an email notification when the sensors are triggered
+1. Implemented the node-red visualization
 
 ### Components Used:
 1. MQ 135 sensor
